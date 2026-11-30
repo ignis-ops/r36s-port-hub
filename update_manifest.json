@@ -1,0 +1,156 @@
+{
+ "format": 1,
+ "name": "R36S PORT HUB",
+ "type": "full",
+ "version": "0.5.5",
+ "version_label": "0.5.5 BETA",
+ "date": "2026-11-30",
+ "description": "Pacote completo do R36S PORT HUB.",
+ "files": [
+  {
+   "path": "R36S PORT HUB.sh",
+   "size": 15668,
+   "sha256": "2914834d9abdb5d5ba6252ffaf84925346dc222c4080d6cddd81017badfe04a3"
+  },
+  {
+   "path": "r36sporthub/bin/7zzs",
+   "size": 3121928,
+   "sha256": "2f9b4ffcdc83eedb737a95bbdb04ab7f4805f8ad92aaef32ccc6b2bf32883209"
+  },
+  {
+   "path": "r36sporthub/bin/es_theme_apply.sh",
+   "size": 1540,
+   "sha256": "d214110b0246b3201b430838a150d8beac578f588ea455021bf8cbf0741e879c"
+  },
+  {
+   "path": "r36sporthub/bin/fetch.sh",
+   "size": 4272,
+   "sha256": "a8eecc6ce59246dafc9eca67bd5b770dcec168c7775d8e73768a0a956bd446c9"
+  },
+  {
+   "path": "r36sporthub/cover.png",
+   "size": 141372,
+   "sha256": "c03ae8b5570913bfe183297d44573a45ef7a7bd14c5a909bee5e9a3518c788ec"
+  },
+  {
+   "path": "r36sporthub/fanart.png",
+   "size": 123504,
+   "sha256": "963122d7eb6b5c79a6962c0aca3a18aba75ad2ff6785774521dba99eb2f6a51f"
+  },
+  {
+   "path": "r36sporthub/game.love",
+   "size": 16685884,
+   "sha256": "9301ff4458e828d2664da4d04dc385fc1cd72f0cadfb977b74c0fd6b039962e3"
+  },
+  {
+   "path": "r36sporthub/gameinfo.xml",
+   "size": 670,
+   "sha256": "6321645e724d9a4e6078aaf0c787c6073d3ca9ea7df3e8a4dfcf50019edeebd3"
+  },
+  {
+   "path": "r36sporthub/licenses/7-Zip-License.txt",
+   "size": 6029,
+   "sha256": "1790374e5352329cedb46ee3808930a88e9ca2f08b82b10fcf5cf605d2c301b1"
+  },
+  {
+   "path": "r36sporthub/licenses/AVATARES-DiceBear.txt",
+   "size": 429,
+   "sha256": "fea60b69a2a3362800f01cd9e4374d0661efc0f1289dfd2d1eb986d999b452f2"
+  },
+  {
+   "path": "r36sporthub/licenses/LICENSE.Inter.txt",
+   "size": 6267,
+   "sha256": "781ffde332be9bdb6ccc527e6ccd6d6a586f3960c2d598b5580b8c7d1ae53d66"
+  },
+  {
+   "path": "r36sporthub/licenses/LICENSE.R36S-PORT-HUB.txt",
+   "size": 2845,
+   "sha256": "622204d49e45722d061ea30d39bed571972f1b730fb7d2f4c6dbe2c20e2e0dd9"
+  },
+  {
+   "path": "r36sporthub/licenses/LICENSE.love2d.txt",
+   "size": 72878,
+   "sha256": "781f3b7254c9a5b721b88c2ff2f61bdb0de5868117f9eb74a394f28ae04caab9"
+  },
+  {
+   "path": "r36sporthub/licenses/LICENSE.luaqrcode.md",
+   "size": 1542,
+   "sha256": "589ed758767cd7bad07510a9bcae16a1b482c022845db1b8dca2838ff33af378"
+  },
+  {
+   "path": "r36sporthub/licenses/OFL-AtkinsonHyperlegible.txt",
+   "size": 4352,
+   "sha256": "f32d22b3908fcad2c86a74000614ec22e6a7f66ea7e867e616026a27aebdc143"
+  },
+  {
+   "path": "r36sporthub/licenses/OFL-Barlow.txt",
+   "size": 4377,
+   "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+  },
+  {
+   "path": "r36sporthub/licenses/OFL-ChakraPetch.txt",
+   "size": 4396,
+   "sha256": "13831d02389d917d22fcfa6c79f98f8acbf61d230add0e73a4d4dc5f3bfb9e56"
+  },
+  {
+   "path": "r36sporthub/licenses/OFL-Kanit.txt",
+   "size": 4383,
+   "sha256": "eb998cc5a685b240cdb46a0b5747e70334c8c57bbd7b1f6b044d75719358df67"
+  },
+  {
+   "path": "r36sporthub/licenses/OFL-PressStart2P.txt",
+   "size": 4413,
+   "sha256": "705960c3281a5765ecc0b59bd4ed7ca59eed165748076bc2fc3e8fdbfeb944b0"
+  },
+  {
+   "path": "r36sporthub/licenses/OFL-TitilliumWeb.txt",
+   "size": 4523,
+   "sha256": "c0562e066174197902a4a10606673d189f067970ef89c6013943b9cf182aadbc"
+  },
+  {
+   "path": "r36sporthub/licenses/UFL-Ubuntu.txt",
+   "size": 4673,
+   "sha256": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002"
+  },
+  {
+   "path": "r36sporthub/logo.png",
+   "size": 133113,
+   "sha256": "2fc1f9974f7028097f9b46f57699337c9ed23dbc5cf8b3e71d6d0d3136f60ed0"
+  },
+  {
+   "path": "r36sporthub/tools/R36S_Analog_Tester.sh",
+   "size": 637,
+   "sha256": "aa000f1484f6f2251043bed68e40f2d6a530e5efdea87d1e9f0b4a88538e4082"
+  },
+  {
+   "path": "r36sporthub/tools/converter_gravacao.html",
+   "size": 7695,
+   "sha256": "b153f0c284c4ee5c38045fa83a698d5c155590a6cfc27832dc1deb14745c9f2e"
+  },
+  {
+   "path": "r36sporthub/tools/r36s_analog_tester/LEIA-ME.txt",
+   "size": 2620,
+   "sha256": "0626794e1ccc410584389f29dcb593433957f2e28a9f874591b5a9e6323494af"
+  },
+  {
+   "path": "r36sporthub/tools/r36s_analog_tester/fonte_menu.bin",
+   "size": 47808,
+   "sha256": "1a2112ebf7ab85d10c624bb079b5d0344a4385616019a695f18c823dc08d4694"
+  },
+  {
+   "path": "r36sporthub/tools/r36s_analog_tester/logo_menu.bin",
+   "size": 56427,
+   "sha256": "94310f8f6d075732145c53192af56d27e563d092ee22fb784e2029f673f04428"
+  },
+  {
+   "path": "r36sporthub/tools/r36s_analog_tester/r36s_analog_tester.py",
+   "size": 65463,
+   "sha256": "6f222630ab44891494f26f8b109baafbaa40052d5967b26b5a4a39796309d5fc"
+  },
+  {
+   "path": "r36sporthub/tools/r36s_analog_tester/ui_imagens.bin",
+   "size": 228752,
+   "sha256": "989581ead0cab9a2b020a2486746fc96890dff93bf538ce401392c59bac3337a"
+  }
+ ]
+}
